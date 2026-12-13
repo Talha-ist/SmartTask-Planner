@@ -171,33 +171,42 @@ No Win32 or GDI+ code is used in this frontend.
 ---
 
 
+
 ## Application Screenshots
 
-Explore the graphical interface of SmartTask Planner — Qt Edition 2.0.
+Explore the modern graphical interface of SmartTask Planner — Qt Edition 2.0.
 
 ### Dashboard
 
 <p align="center">
-  <img src="screenshots/dashboard.png" width="95%" alt="SmartTask Planner Dashboard"/>
+  <img src="./SCREENSHOTS/dashboard.png" width="95%" alt="SmartTask Planner Dashboard"/>
 </p>
 
 ### Task Management & Priority Management
 
 | Task Management | Priority Management |
 |:---:|:---:|
-| <img src="screenshots/task-management.png" width="100%"/> | <img src="screenshots/priority.png" width="100%"/> |
+| <img src="./SCREENSHOTS/task-management.png" width="100%" alt="Task Management"/> | <img src="./SCREENSHOTS/priority.png" width="100%" alt="Priority Management"/> |
 
 ### Pending Tasks & Calendar
 
 | Pending Tasks | Calendar |
 |:---:|:---:|
-| <img src="screenshots/pending-tasks.png" width="100%"/> | <img src="screenshots/calendar.png" width="100%"/> |
+| <img src="./SCREENSHOTS/pending-tasks.png" width="100%" alt="Pending Tasks"/> | <img src="./SCREENSHOTS/calendar.png" width="100%" alt="Calendar"/> |
 
 ### Reminders & Dependencies
 
 | Reminders | Dependencies |
 |:---:|:---:|
-| <img src="screenshots/reminders.png" width="100%"/> | <img src="screenshots/dependencies.png" width="100%"/> |
+| <img src="./SCREENSHOTS/reminders.png" width="100%" alt="Reminders"/> | <img src="./SCREENSHOTS/dependencies.png" width="100%" alt="Dependencies"/> |
+
+### Application Settings
+
+<p align="center">
+  <img src="./SCREENSHOTS/settings.png" width="95%" alt="Application Settings"/>
+</p>
+
+---
 
 ### Application Settings
 
