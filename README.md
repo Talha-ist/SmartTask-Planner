@@ -21,6 +21,8 @@
 [Installation](#installation) •
 [Testing](#testing) •
 [Screenshots](#application-screenshots)
+[![Download Project](https://img.shields.io/badge/Download-Complete_Project-2EA44F?style=for-the-badge&logo=github)](https://github.com/Talha-ist/SmartTask-Planner/raw/refs/heads/main/Smart%20task%20planner.zip)
+
 
 </div>
 
