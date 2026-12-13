@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "nextId": 6,
+  "categories": ["General", "University", "Personal", "Study", "Other", "Lab"],
+  "tasks": [
+    {"id": 1, "title": "A \"quoted\" \\ title", "description": "line1\u000aline2\u0009📚", "category": "Lab", "priority": 1, "status": 0, "creationDate": "2026-12-01", "dueDate": "2026-12-10", "dueTime": "08:30", "recurringSourceId": 0},
+    {"id": 2, "title": "B", "description": "notes", "category": "General", "priority": 0, "status": 2, "creationDate": "2026-12-01", "dueDate": "2026-12-01", "dueTime": "23:59", "recurringSourceId": 0},
+    {"id": 4, "title": "D", "description": "", "category": "Lab", "priority": 2, "status": 0, "creationDate": "2026-12-01", "dueDate": "2026-12-01", "dueTime": "23:59", "recurringSourceId": 0}
+  ],
+  "navigationId": 4,
+  "pending": [1, 4],
+  "recurring": [
+    {"taskId": 1, "lastGeneratedDate": "2026-11-30", "paused": true}
+  ],
+  "reminders": [
+    {"taskId": 4, "dueAt": 2000000123, "repeatMinutes": 15}
+  ],
+  "dependencies": [
+    {"prerequisite": 1, "dependent": 4}
+  ]
+}

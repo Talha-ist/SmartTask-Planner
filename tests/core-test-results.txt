@@ -1,0 +1,32 @@
+Internal ctest changing into directory: /tmp/smartqt-build
+Test project /tmp/smartqt-build
+      Start  1: test_bst
+ 1/13 Test  #1: test_bst .........................   Passed    0.01 sec
+      Start  2: test_graph
+ 2/13 Test  #2: test_graph .......................   Passed    0.00 sec
+      Start  3: test_hash
+ 3/13 Test  #3: test_hash ........................   Passed    0.00 sec
+      Start  4: test_history
+ 4/13 Test  #4: test_history .....................   Passed    0.00 sec
+      Start  5: test_navigation
+ 5/13 Test  #5: test_navigation ..................   Passed    0.00 sec
+      Start  6: test_planner_views
+ 6/13 Test  #6: test_planner_views ...............   Passed    0.00 sec
+      Start  7: test_priority
+ 7/13 Test  #7: test_priority ....................   Passed    0.02 sec
+      Start  8: test_queue
+ 8/13 Test  #8: test_queue .......................   Passed    0.00 sec
+      Start  9: test_recurring
+ 9/13 Test  #9: test_recurring ...................   Passed    0.00 sec
+      Start 10: test_reminders
+10/13 Test #10: test_reminders ...................   Passed    0.00 sec
+      Start 11: test_searching
+11/13 Test #11: test_searching ...................   Passed    0.00 sec
+      Start 12: test_sorting
+12/13 Test #12: test_sorting .....................   Passed    0.04 sec
+      Start 13: test_storage
+13/13 Test #13: test_storage .....................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 13
+
+Total Test time (real) =   0.10 sec
