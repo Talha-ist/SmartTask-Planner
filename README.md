@@ -208,14 +208,6 @@ Explore the modern graphical interface of SmartTask Planner — Qt Edition 2.0.
 
 ---
 
-### Application Settings
-
-<p align="center">
-  <img src="screenshots/settings.png" width="95%" alt="Application Settings"/>
-</p>
-
----
-
 ## Installation
 
 ### System Requirements
